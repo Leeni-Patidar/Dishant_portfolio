@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background: #0f172a;
+    color: #e2e8f0;
+  }
+
+  body {
+    background: #0f172a;
+    color: #e2e8f0;
+  }
+
+  * {
+    border-color: #374151;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+  }
+
+  .animation-delay-200 {
+    animation-delay: 0.2s;
+  }
+
+  .animation-delay-400 {
+    animation-delay: 0.4s;
+  }
+
+  .animate-bounce-slow {
+    animation: bounce 3s infinite;
+  }
+
+  .animate-gradient {
+    background-size: 200% 200%;
+    animation: gradient 3s ease infinite;
+  }
+
+  /* Force dark theme classes */
+  .bg-white {
+    background-color: #1e293b !important;
+  }
+
+  .text-gray-900 {
+    color: #f8fafc !important;
+  }
+
+  .text-gray-700 {
+    color: #cbd5e1 !important;
+  }
+
+  .text-gray-600 {
+    color: #94a3b8 !important;
+  }
+
+  .border-gray-200 {
+    border-color: #374151 !important;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes bounce {
+  0%,
+  20%,
+  53%,
+  80%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  40%,
+  43% {
+    transform: translate3d(0, -15px, 0);
+  }
+  70% {
+    transform: translate3d(0, -7px, 0);
+  }
+  90% {
+    transform: translate3d(0, -2px, 0);
+  }
+}
+
+/* Custom scrollbar styling (dark theme) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #1f2937;
+}
+
+::-webkit-scrollbar-thumb {
+  background-image: linear-gradient(to bottom, #3b82f6, #8b5cf6);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-image: linear-gradient(to bottom, #2563eb, #7c3aed);
+}
+
+/* Ensure all backgrounds are dark */
+.bg-gradient-to-br {
+  background: linear-gradient(to bottom right, #0f172a, #1e293b) !important;
+}
+
+.bg-slate-50 {
+  background-color: #1e293b !important;
+}
+
+.bg-blue-50 {
+  background-color: #1e293b !important;
+}

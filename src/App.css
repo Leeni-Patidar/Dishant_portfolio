@@ -1,0 +1,106 @@
+/* Dark theme only styles */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  background: #0f172a; /* dark background */
+  color: #e2e8f0; /* light text */
+  min-height: 100vh;
+}
+
+body {
+  background: #0f172a;
+  color: #e2e8f0;
+  margin: 0;
+  padding: 0;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+  background: #1e293b; /* dark card background */
+  color: #e2e8f0;
+  border: 1px solid #374151;
+  border-radius: 0.5rem;
+}
+
+.read-the-docs {
+  color: #94a3b8;
+}
+
+/* Ensure all text is light colored */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #f8fafc;
+}
+
+p {
+  color: #cbd5e1;
+}
+
+a {
+  color: #60a5fa;
+}
+
+a:hover {
+  color: #93c5fd;
+}
+
+/* Button styles for dark theme */
+button {
+  background: #1e293b;
+  color: #e2e8f0;
+  border: 1px solid #374151;
+}
+
+button:hover {
+  background: #374151;
+}
+
+/* Input styles for dark theme */
+input,
+textarea {
+  background: #1e293b;
+  color: #e2e8f0;
+  border: 1px solid #374151;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #60a5fa;
+  outline: none;
+}
